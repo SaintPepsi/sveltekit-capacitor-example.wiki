@@ -8,13 +8,13 @@ React Native exists, but it means learning React Native's component system, figh
 
 ### What you'll need
 
-- [[Xcode](https://developer.apple.com/xcode/)](https://developer.apple.com/xcode/) for iOS builds (Mac required, unfortunately)
-- [[Android Studio](https://developer.android.com/studio)](https://developer.android.com/studio) for Android builds
-- Package manager - [[Bun](https://bun.com/)](https://bun.com/) works well
-- [[SvelteKit](https://svelte.dev/docs/kit/creating-a-project)](https://svelte.dev/docs/kit/creating-a-project)
-- [[Capacitor](https://capacitorjs.com/docs/getting-started)](https://capacitorjs.com/docs/getting-started)
+- [Xcode](https://developer.apple.com/xcode/) for iOS builds (Mac required, unfortunately)
+- [Android Studio](https://developer.android.com/studio) for Android builds
+- Package manager - [Bun](https://bun.com/) works well
+- [SvelteKit - Creating a project](https://svelte.dev/docs/kit/creating-a-project)
+- [Capacitor - getting started](https://capacitorjs.com/docs/getting-started)
 
-[[Example project on GitHub](https://github.com/SaintPepsi/sveltekit-capacitor-example)](https://github.com/SaintPepsi/sveltekit-capacitor-example)
+[Example project on GitHub](https://github.com/SaintPepsi/sveltekit-capacitor-example)
 
 ### Adapter setup
 
@@ -26,7 +26,7 @@ bun i -D @sveltejs/adapter-static
 
 ```
 
-If you prefer Vercel for web, see their [[adapter docs](https://svelte.dev/docs/kit/adapter-vercel)](https://svelte.dev/docs/kit/adapter-vercel).
+If you prefer Vercel for web, see their [adapter docs](https://svelte.dev/docs/kit/adapter-vercel).
 
 Each platform gets its own build folder:
 
@@ -123,7 +123,7 @@ That's it. Your SvelteKit app running in a native container.
 
 ### Cloudflare setup
 
-Reference: [[SvelteKit Cloudflare adapter docs](https://svelte.dev/docs/kit/adapter-cloudflare)](https://svelte.dev/docs/kit/adapter-cloudflare)
+Reference: [SvelteKit Cloudflare adapter docs](https://svelte.dev/docs/kit/adapter-cloudflare)
 
 Your `wrangler.jsonc`:
 
@@ -187,7 +187,7 @@ export default config;
 
 ```
 
-More config options: [[Capacitor config docs](https://capacitorjs.com/docs/config)](https://capacitorjs.com/docs/config)
+More config options: [Capacitor config docs](https://capacitorjs.com/docs/config)
 
 Run the live reload build:
 
@@ -219,7 +219,7 @@ One codebase. Three platforms. Your team writes TypeScript, HTML, and CSS - skil
 
 **Team of two can maintain production apps.** One of us only has Windows - the cross-platform npm packages (cross-env, shx) mean we both work on the same codebase without platform friction. No "works on my Mac" issues.
 
-I've shipped one production app with this exact setup: [[EATView](https://eatview.app/)](https://eatview.app/). Before SvelteKit + Capacitor, I built three other production apps using PhoneGap and Cordova, plus dozens more as experiments. The tooling has improved significantly - Capacitor's plugin ecosystem and SvelteKit's type safety make this the best iteration of the approach.
+I've shipped one production app with this exact setup: [EATView](https://eatview.app/). Before SvelteKit + Capacitor, I built three other production apps using PhoneGap and Cordova, plus dozens more as experiments. The tooling has improved significantly - Capacitor's plugin ecosystem and SvelteKit's type safety make this the best iteration of the approach.
 
 SvelteKit's type sharing between endpoints and frontend means your API contracts stay in sync automatically. Change a route's response type, your frontend knows immediately.
 
@@ -227,8 +227,8 @@ The entire Capacitor plugin ecosystem is available - in-app purchases, push noti
 
 Credit to Stanislav Khromov's articles - they laid the groundwork for this approach:
 
-- [[The missing guide to understanding adapter-static in SvelteKit](https://khromov.se/the-missing-guide-to-understanding-adapter-static-in-sveltekit/)](https://khromov.se/the-missing-guide-to-understanding-adapter-static-in-sveltekit/)
-- [[How I published a gratitude journaling app for iOS and Android using SvelteKit and Capacitor](https://khromov.se/how-i-published-a-gratitude-journaling-app-for-ios-and-android-using-sveltekit-and-capacitor/)](https://khromov.se/how-i-published-a-gratitude-journaling-app-for-ios-and-android-using-sveltekit-and-capacitor/)
+- [The missing guide to understanding adapter-static in SvelteKit](https://khromov.se/the-missing-guide-to-understanding-adapter-static-in-sveltekit/)
+- [How I published a gratitude journaling app for iOS and Android using SvelteKit and Capacitor](https://khromov.se/how-i-published-a-gratitude-journaling-app-for-ios-and-android-using-sveltekit-and-capacitor/)
 
 His articles go much deeper technically - read them if you want the full technical breakdown.
 
